@@ -2,4 +2,4 @@
 
 This is a test repository for dsh-superagent.
 
-It contains a speeling mistake on purpose.
+It contains a spelling mistake on purpose.
